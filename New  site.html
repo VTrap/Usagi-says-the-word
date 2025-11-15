@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <style>
+    body {
+        background-color: rgb(253, 241, 203);
+    }
+    </style>
+</head>
+<body>
+
+<audio id="myAudio" src="https://files.catbox.moe/v8motq.mp3">
+</audio>
+
+<style>
+.column {
+  float: left;
+  width: 40%;
+  padding: 5px;
+}
+
+
+.row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.button {
+  position:absolute;
+  background-color:rgb(253, 241, 203);
+  top: 22%;
+  left: 56%;
+  z-index: 0;
+  transform: translate(-50%, -50%);
+  border: none;
+  color: rgb(0, 0, 0);
+  padding: 15px 80px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 20px;
+  cursor: pointer;
+  transition-duration: 0.4s;
+}
+* {
+  box-sizing: border-box;
+}
+
+</style>
+
+<div class="row">
+  <div class="column">
+  <img src="https://media.discordapp.net/attachments/1224518311383928882/1438177144017780816/USAGI___ICON__chiikawa.jpeg?ex=6915ee57&is=69149cd7&hm=67055ed9a0fcef373517976337822d757686a2796b67be276cc58a23e27c5b12&=&format=webp" style="width:550px">
+  </div>
+  <div class="column">
+    <img src="https://media.discordapp.net/attachments/1224518311383928882/1438182102217527489/speech-bubble-png-0.png?ex=6915f2f5&is=6914a175&hm=f936811fd103dd195ce2d3860e5703ab5b233555eebf690275bb67db581d22f0&=&format=webp&quality=lossless&width=838&height=631" style="width:400px">
+    <button class="button button1" onclick="playSound()">Click me!</button>
+  </div>
+</div>
+<style>
+  .button1:hover {box-shadow: 0 8px 20px 0 rgba(0,0,0,0.6);}
+</style>
+
+<script>
+function playSound() {
+    const audio = document.getElementById("myAudio");
+    audio.currentTime = 0.2;
+    audio.play();
+}
+</script>
+
+</body>
+
+</html>
